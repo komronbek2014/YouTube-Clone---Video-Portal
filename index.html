@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Clone - Video Portal</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-left">
+            <i class="fas fa-bars menu-icon" id="sidebarToggle"></i>
+            <a href="#" class="logo">
+                <i class="fab fa-youtube"></i>
+                <span>YouTube</span>
+            </a>
+        </div>
+        <div class="header-middle">
+            <div class="search-box">
+                <input type="text" class="search-input" placeholder="Qidirish">
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+            <button class="mic-btn"><i class="fas fa-microphone"></i></button>
+        </div>
+        <div class="header-right">
+            <i class="fas fa-video header-icon"></i>
+            <i class="far fa-bell header-icon"></i>
+            <div class="profile-img" id="themeToggle">A</div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-item active">
+                <i class="fas fa-home"></i>
+                <span>Asosiy</span>
+            </div>
+            <div class="sidebar-item">
+                <i class="fas fa-play-circle"></i>
+                <span>Shorts</span>
+            </div>
+            <div class="sidebar-item">
+                <i class="fas fa-layer-group"></i>
+                <span>Obunalar</span>
+            </div>
+            <div class="sidebar-divider"></div>
+            <div class="sidebar-title">Siz</div>
+            <div class="sidebar-item">
+                <i class="fas fa-user-circle"></i>
+                <span>Kanalingiz</span>
+            </div>
+            <div class="sidebar-item">
+                <i class="fas fa-history"></i>
+                <span>Tarix</span>
+            </div>
+            <div class="sidebar-item">
+                <i class="fas fa-clock"></i>
+                <span>Keyinroq ko'rish</span>
+            </div>
+            <div class="sidebar-item">
+                <i class="fas fa-thumbs-up"></i>
+                <span>Yoqtirilgan videolar</span>
+            </div>
+            <div class="sidebar-divider"></div>
+            <div class="sidebar-title">Obunalar</div>
+            <div class="sidebar-item">
+                <div class="channel-avatar" style="width: 24px; height: 24px; background: #2196F3;"></div>
+                <span>Najot Ta'lim</span>
+            </div>
+            <div class="sidebar-item">
+                <div class="channel-avatar" style="width: 24px; height: 24px; background: #FF9800;"></div>
+                <span>Daryo Uz</span>
+            </div>
+            <div class="sidebar-item">
+                <div class="channel-avatar" style="width: 24px; height: 24px; background: #4CAF50;"></div>
+                <span>Terabayt.uz</span>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="content">
+            <div class="tags-bar">
+                <div class="tag active">Barchasi</div>
+                <div class="tag">Musiqa</div>
+                <div class="tag">O'yinlar</div>
+                <div class="tag">Jonli efir</div>
+                <div class="tag">Dasturlash</div>
+                <div class="tag">Futbol</div>
+                <div class="tag">Yangiliklar</div>
+                <div class="tag">Siyosat</div>
+                <div class="tag">Pazandachilik</div>
+                <div class="tag">Sayohat</div>
+                <div class="tag">Multfilmlar</div>
+                <div class="tag">Kino</div>
+            </div>
+
+            <div class="video-grid" id="videoGrid">
+                <!-- Videolar JS orqali qo'shiladi -->
+            </div>
+        </main>
+    </div>
+
+<script src="./script.js"></script>
+</body>
+</html>
